@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITBookStore | Luxury Literary Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Mesh Gradient Background Blobs -->
+    <div class="mesh-gradient">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="noise-overlay"></div>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                    stroke="url(#gold-gradient)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#f9d774;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 7v14" />
+                    <path
+                        d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a4 4 0 0 0-4 3 4 4 0 0 0-4-3z" />
+                </svg>
+                <span class="logo-text">LITBookStore</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#books" class="nav-link">Collection</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#about" class="nav-link">Our Story</a></li>
+                    <li><a href="#add-book" class="nav-link">Curate</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="moon-icon">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="sun-icon hidden">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <div class="cart-wrapper">
+                    <button id="cart-btn" class="icon-btn" aria-label="Open Cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span id="cart-count" class="cart-badge hidden">0</span>
+                    </button>
+                </div>
+                <!-- Login Button -->
+                <a href="login.html" id="login-btn" class="icon-btn" aria-label="Login">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </a>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero reveal">
+            <div class="container hero-content">
+                <h1>Curated Literary Excellence</h1>
+                <p>Immerse yourself in a world of timeless classics and modern masterpieces. We define the art of
+                    reading.</p>
+                <a href="#books" class="btn btn-primary">Explore Collection</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+            <div class="about-bg-text">Legacy</div>
+            <div class="container">
+                <div class="about-editorial">
+                    <div class="about-image-wrapper">
+                        <div class="decorative-leaf left">
+                            <svg width="120" height="120" viewBox="0 0 120 120" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10 110C10 110 40 100 60 60C80 20 110 10 110 10C110 10 100 40 60 60C20 80 10 110 10 110Z"
+                                    fill="url(#gold-gradient)" opacity="0.2" />
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=800"
+                            alt="Founder of LITBookStore" class="founder-img">
+                        <div class="image-accent"></div>
+                    </div>
+                    <div class="about-text-content">
+                        <span class="section-subtitle">Since 1984</span>
+                        <h3>Crafting a <span class="text-gold">Literary Legacy</span></h3>
+                        <div class="editorial-body">
+                            <p class="lead">Founded on the principle that a book is not just a bound collection of
+                                pages, but a gateway
+                                to another world.</p>
+                            <p>We meticulously curate every title in our collection, ensuring only the
+                                most profound, impactful, and beautifully crafted works make it to our shelves. Our
+                                mission is to bring the luxury of a private library to your fingertips.</p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-card">
+                                <span class="stat-number">10k+</span>
+                                <span class="stat-label">Curated Titles</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Concierge</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number" id="visitor-count">1.2M+</span>
+                                <span class="stat-label">Readers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="decorative-leaf right">
+                <svg width="200" height="200" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 110C10 110 40 100 60 60C80 20 110 10 110 10C110 10 100 40 60 60C20 80 10 110 10 110Z"
+                        fill="url(#gold-gradient)" opacity="0.1" />
+                </svg>
+            </div>
+        </section>
+
+        <section id="books" class="books-section reveal">
+            <div class="collection-bg-text">Bibliotheca</div>
+            <div class="container">
+                <div class="section-header editorial-header">
+                    <span class="section-subtitle">Private Gallery</span>
+                    <h2>The Collection</h2>
+                    <p>Handpicked for the discerning reader. Only the most profound works make it to our gallery.</p>
+                </div>
+
+                <div class="collection-controls glass-controls">
+                    <div class="search-container">
+                        <div class="search-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </div>
+                        <input type="text" id="search" placeholder="Search titles, authors, or genres...">
+                    </div>
+                    <div class="category-filters">
+                        <button class="category-chip active" data-category="all">All Titles</button>
+                        <button class="category-chip" data-category="Fiction">Fiction</button>
+                        <button class="category-chip" data-category="non-fiction">Non-Fiction</button>
+                        <button class="category-chip" data-category="sci-fi">Sci-Fi</button>
+                        <button class="category-chip" data-category="biography">Biography</button>
+                    </div>
+                </div>
+
+                <div id="book-list" class="book-grid">
+                    <!-- Dynamic book cards will appear here -->
+                </div>
+                <div id="no-books" class="no-books hidden">
+                    <p>No titles found matching your criteria.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Guest Testimonials</h2>
+                    <p>What our esteemed readers have to say.</p>
+                </div>
+
+                <div id="reviews-grid" class="reviews-grid">
+                    <!-- Dynamic reviews will appear here -->
+                </div>
+
+                <div class="review-form-container">
+                    <h3>Leave a Review</h3>
+                    <form id="review-form">
+                        <div class="form-group">
+                            <label>Rating</label>
+                            <div class="star-rating">
+                                <input type="radio" id="star5" name="rating" value="5"><label for="star5"></label>
+                                <input type="radio" id="star4" name="rating" value="4"><label for="star4"></label>
+                                <input type="radio" id="star3" name="rating" value="3"><label for="star3"></label>
+                                <input type="radio" id="star2" name="rating" value="2"><label for="star2"></label>
+                                <input type="radio" id="star1" name="rating" value="1"><label for="star1"></label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-name">Name</label>
+                            <input type="text" id="review-name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-text">Comment</label>
+                            <textarea id="review-text" rows="4" placeholder="Share your experience..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Post Review</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="add-book" class="add-book-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Curate the Collection</h2>
+                    <p>Contribute to our expanding library of excellence.</p>
+                </div>
+                <form id="book-form" class="book-form">
+                    <div class="form-group">
+                        <label for="title">Title</label>
+                        <input type="text" id="title" placeholder="Enter book title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="author">Author</label>
+                        <input type="text" id="author" placeholder="Enter author name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Price ($)</label>
+                        <input type="number" id="price" placeholder="0.00" step="0.01" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="Fiction">Fiction</option>
+                            <option value="non-fiction">Non-Fiction</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="biography">Biography</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="image">Cover Image URL</label>
+                        <input type="url" id="image" placeholder="https://example.com/image.jpg">
+                        <small>Leave empty for a random artistic cover.</small>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Add to Collection</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Concierge Service</h2>
+                    <p>We are here to assist with your literary needs.</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Direct Line</h3>
+                                <p>+1 (555) LUX-BOOK</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Concierge Email</h3>
+                                <p>concierge@litbookstore.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Private Gallery</h3>
+                                <p>123 Literary Avenue, New York, NY</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" placeholder="Sir/Madam" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" placeholder="private@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Inquiry</label>
+                            <textarea id="contact-message" rows="5" placeholder="How may we assist you?"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 LITBookStore. The Art of Reading.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-overlay" class="cart-overlay hidden"></div>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Selection</h2>
+            <button id="close-cart" class="icon-btn" aria-label="Close Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Dynamic items will be added here -->
+            <div class="empty-cart-msg">
+                <p>Your collection is empty.</p>
+                <a href="#books" class="btn-text">Discover Titles</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary btn-block">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Reading Mode Modal -->
+    <div id="book-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content paper-texture">
+            <button class="modal-close" aria-label="Close Modal">&times;</button>
+            <div id="modal-body" class="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <!-- Auth Modal Removed (Moved to login.html) -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
